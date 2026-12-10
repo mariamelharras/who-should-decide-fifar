@@ -21,7 +21,7 @@ Months 3 to 6 are used for training and month 7 for testing. Nothing is tuned on
 Python 3.13, pandas 2.2.3, NumPy 2.4.6, scikit-learn 1.6.1, LightGBM 4.6.0 (Google Colab). Results may differ slightly with other versions, because the synthetic analysts and models depend on library versions.
 
 ## Citation
-El Harras, M., et al. Who should decide? A framework for human-AI decision allocation in banking fraud and its empirical evaluation on the FiFAR benchmark. *Advances in Human-Computer Interaction* (under review).
+El Harras, M., et al. Human and AI decision allocation in banking fraud: a conceptual framework and empirical study. *Advances in Human-Computer Interaction* (under review).
 
 ## References
 Alves, J. V., et al. (2025). A benchmarking framework and dataset for learning to defer in human-AI decision-making. *Scientific Data*, 12, 506.
